@@ -2,7 +2,10 @@
 
 ###
 
-<p align="left">Me chamo Enrico Bertolucci, tenho 27 anos e sou natural do Rio Grande do Sul. Sou apaixonado por tecnologia e atuo na área de Business Intelligence, com foco em análise de dados. Estou cursando Análise e Desenvolvimento de Sistemas e busco aplicar minhas habilidades interpessoais, raciocínio lógico e dedicação na construção de soluções digitais que gerem valor e apoiem a tomada de decisão.</p>
+<p align="left">Sou Analista de Dados & BI e gosto de transformar dados em informações que ajudam pessoas a tomar decisões melhores. Trabalho com Power BI, SQL, DAX e modelagem de dados, atendendo diferentes áreas de negócio.
+Sou um profissional proativo e de olhar crítico. Estou sempre buscando o que pode ser melhorado, seja um processo, um relatório ou a forma como o time trabalha, e gosto de tomar a iniciativa para fazer acontecer. Vejo a inteligência artificial como uma grande aliada e a uso no dia a dia para trabalhar de forma mais eficiente.
+Antes da tecnologia, passei quase 10 anos no atendimento ao público em Gramado, um dos principais destinos turísticos do país. Foi lá que desenvolvi as habilidades que mais me definem como profissional: comunicação, escuta ativa, empatia, facilidade de relacionamento e trabalho em equipe. Hoje elas são essenciais em TI, porque um bom projeto de dados começa por entender as pessoas e o que elas realmente precisam.
+Gosto de desafios, aprendo rápido e estou sempre em busca de evoluir..</p>
 
 ###
 
