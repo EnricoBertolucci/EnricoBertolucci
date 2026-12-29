@@ -3,9 +3,12 @@
 ###
 
 <p align="left">Sou Analista de Dados & BI e gosto de transformar dados em informações que ajudam pessoas a tomar decisões melhores. Trabalho com Power BI, SQL, DAX e modelagem de dados, atendendo diferentes áreas de negócio.
+<br><br>
 Sou um profissional proativo e de olhar crítico. Estou sempre buscando o que pode ser melhorado, seja um processo, um relatório ou a forma como o time trabalha, e gosto de tomar a iniciativa para fazer acontecer. Vejo a inteligência artificial como uma grande aliada e a uso no dia a dia para trabalhar de forma mais eficiente.
+<br><br>
 Antes da tecnologia, passei quase 10 anos no atendimento ao público em Gramado, um dos principais destinos turísticos do país. Foi lá que desenvolvi as habilidades que mais me definem como profissional: comunicação, escuta ativa, empatia, facilidade de relacionamento e trabalho em equipe. Hoje elas são essenciais em TI, porque um bom projeto de dados começa por entender as pessoas e o que elas realmente precisam.
-Gosto de desafios, aprendo rápido e estou sempre em busca de evoluir..</p>
+<br><br>
+Gosto de desafios, aprendo rápido e estou sempre em busca de evoluir.</p>
 
 ###
 
@@ -14,13 +17,17 @@ Gosto de desafios, aprendo rápido e estou sempre em busca de evoluir..</p>
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
+  <img src="https://api.iconify.design/logos/microsoft-power-bi.svg" height="40" alt="power bi logo"  />
+  <img width="12" />
+  <img src="https://api.iconify.design/vscode-icons/file-type-sql.svg" height="40" alt="sql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
 </div>
 
 ###
@@ -44,7 +51,7 @@ Gosto de desafios, aprendo rápido e estou sempre em busca de evoluir..</p>
 ###
 
 <div align="left">
-  <a href="www.linkedin.com/in/enrico-bertolucci" target="_blank">
+  <a href="https://www.linkedin.com/in/enrico-bertolucci" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
 </div>
